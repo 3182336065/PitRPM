@@ -1,0 +1,9 @@
+# Trained weights (119 MB) exceed the GitHub 100 MB per-file limit.
+# Attach weights/yolo11x_seg_fold2.pt to a GitHub Release instead.
+weights/*.pt
+weights/*.pth
+
+__pycache__/
+*.pyc
+_tmp_*
+.DS_Store

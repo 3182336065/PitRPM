@@ -1,0 +1,452 @@
+{
+ "001_1": {
+  "specimen": 1,
+  "field_um": [
+   256.0,
+   256.0
+  ],
+  "pixel_size_um": 0.25,
+  "n_instances": 15,
+  "instances": [
+   {
+    "id": 1,
+    "area_um2": 79.94,
+    "max_depth_um": 3.955,
+    "mean_depth_um": 2.753
+   },
+   {
+    "id": 2,
+    "area_um2": 8.5,
+    "max_depth_um": 3.081,
+    "mean_depth_um": 2.64
+   },
+   {
+    "id": 3,
+    "area_um2": 83.12,
+    "max_depth_um": 6.827,
+    "mean_depth_um": 4.497
+   },
+   {
+    "id": 4,
+    "area_um2": 67.0,
+    "max_depth_um": 8.036,
+    "mean_depth_um": 4.13
+   },
+   {
+    "id": 5,
+    "area_um2": 38.25,
+    "max_depth_um": 3.735,
+    "mean_depth_um": 2.583
+   },
+   {
+    "id": 6,
+    "area_um2": 38.31,
+    "max_depth_um": 4.234,
+    "mean_depth_um": 2.823
+   },
+   {
+    "id": 7,
+    "area_um2": 123.31,
+    "max_depth_um": 5.703,
+    "mean_depth_um": 2.934
+   },
+   {
+    "id": 8,
+    "area_um2": 14.63,
+    "max_depth_um": 2.522,
+    "mean_depth_um": 2.091
+   },
+   {
+    "id": 9,
+    "area_um2": 116.44,
+    "max_depth_um": 5.072,
+    "mean_depth_um": 3.255
+   },
+   {
+    "id": 10,
+    "area_um2": 37.31,
+    "max_depth_um": 3.778,
+    "mean_depth_um": 2.942
+   },
+   {
+    "id": 11,
+    "area_um2": 32.0,
+    "max_depth_um": 4.229,
+    "mean_depth_um": 2.662
+   },
+   {
+    "id": 12,
+    "area_um2": 10.5,
+    "max_depth_um": 3.037,
+    "mean_depth_um": 2.528
+   },
+   {
+    "id": 13,
+    "area_um2": 11.69,
+    "max_depth_um": 2.109,
+    "mean_depth_um": 1.905
+   },
+   {
+    "id": 14,
+    "area_um2": 165.0,
+    "max_depth_um": 6.282,
+    "mean_depth_um": 3.896
+   },
+   {
+    "id": 15,
+    "area_um2": 58.81,
+    "max_depth_um": 5.647,
+    "mean_depth_um": 3.662
+   }
+  ]
+ },
+ "002_2": {
+  "specimen": 1,
+  "field_um": [
+   256.0,
+   256.0
+  ],
+  "pixel_size_um": 0.25,
+  "n_instances": 13,
+  "instances": [
+   {
+    "id": 1,
+    "area_um2": 9.25,
+    "max_depth_um": 2.702,
+    "mean_depth_um": 2.171
+   },
+   {
+    "id": 2,
+    "area_um2": 12.56,
+    "max_depth_um": 2.789,
+    "mean_depth_um": 2.21
+   },
+   {
+    "id": 3,
+    "area_um2": 179.19,
+    "max_depth_um": 4.536,
+    "mean_depth_um": 2.99
+   },
+   {
+    "id": 4,
+    "area_um2": 63.81,
+    "max_depth_um": 3.312,
+    "mean_depth_um": 2.398
+   },
+   {
+    "id": 5,
+    "area_um2": 58.38,
+    "max_depth_um": 2.653,
+    "mean_depth_um": 2.065
+   },
+   {
+    "id": 6,
+    "area_um2": 19.06,
+    "max_depth_um": 3.367,
+    "mean_depth_um": 2.578
+   },
+   {
+    "id": 7,
+    "area_um2": 5.88,
+    "max_depth_um": 2.73,
+    "mean_depth_um": 2.397
+   },
+   {
+    "id": 8,
+    "area_um2": 151.12,
+    "max_depth_um": 5.438,
+    "mean_depth_um": 3.008
+   },
+   {
+    "id": 9,
+    "area_um2": 4.06,
+    "max_depth_um": 2.773,
+    "mean_depth_um": 2.445
+   },
+   {
+    "id": 10,
+    "area_um2": 349.94,
+    "max_depth_um": 7.154,
+    "mean_depth_um": 3.484
+   },
+   {
+    "id": 11,
+    "area_um2": 49.44,
+    "max_depth_um": 3.599,
+    "mean_depth_um": 2.407
+   },
+   {
+    "id": 12,
+    "area_um2": 12.88,
+    "max_depth_um": 2.223,
+    "mean_depth_um": 1.847
+   },
+   {
+    "id": 13,
+    "area_um2": 51.38,
+    "max_depth_um": 4.337,
+    "mean_depth_um": 3.09
+   }
+  ]
+ },
+ "081_81": {
+  "specimen": 21,
+  "field_um": [
+   256.0,
+   256.0
+  ],
+  "pixel_size_um": 0.25,
+  "n_instances": 11,
+  "instances": [
+   {
+    "id": 1,
+    "area_um2": 9.5,
+    "max_depth_um": 2.054,
+    "mean_depth_um": 1.688
+   },
+   {
+    "id": 2,
+    "area_um2": 81.06,
+    "max_depth_um": 4.187,
+    "mean_depth_um": 2.632
+   },
+   {
+    "id": 3,
+    "area_um2": 20.62,
+    "max_depth_um": 3.804,
+    "mean_depth_um": 2.621
+   },
+   {
+    "id": 4,
+    "area_um2": 11.0,
+    "max_depth_um": 2.813,
+    "mean_depth_um": 1.86
+   },
+   {
+    "id": 5,
+    "area_um2": 43.88,
+    "max_depth_um": 3.847,
+    "mean_depth_um": 2.778
+   },
+   {
+    "id": 6,
+    "area_um2": 5.69,
+    "max_depth_um": 2.173,
+    "mean_depth_um": 2.023
+   },
+   {
+    "id": 7,
+    "area_um2": 11.31,
+    "max_depth_um": 2.608,
+    "mean_depth_um": 1.984
+   },
+   {
+    "id": 8,
+    "area_um2": 3.56,
+    "max_depth_um": 2.577,
+    "mean_depth_um": 2.066
+   },
+   {
+    "id": 9,
+    "area_um2": 169.5,
+    "max_depth_um": 4.726,
+    "mean_depth_um": 3.362
+   },
+   {
+    "id": 10,
+    "area_um2": 87.75,
+    "max_depth_um": 4.682,
+    "mean_depth_um": 3.07
+   },
+   {
+    "id": 11,
+    "area_um2": 8.69,
+    "max_depth_um": 2.033,
+    "mean_depth_um": 1.669
+   }
+  ]
+ },
+ "082_82": {
+  "specimen": 21,
+  "field_um": [
+   256.0,
+   256.0
+  ],
+  "pixel_size_um": 0.25,
+  "n_instances": 4,
+  "instances": [
+   {
+    "id": 1,
+    "area_um2": 116.75,
+    "max_depth_um": 4.945,
+    "mean_depth_um": 3.07
+   },
+   {
+    "id": 2,
+    "area_um2": 9.62,
+    "max_depth_um": 3.723,
+    "mean_depth_um": 2.814
+   },
+   {
+    "id": 3,
+    "area_um2": 9.38,
+    "max_depth_um": 2.587,
+    "mean_depth_um": 2.362
+   },
+   {
+    "id": 4,
+    "area_um2": 9.31,
+    "max_depth_um": 3.072,
+    "mean_depth_um": 2.314
+   }
+  ]
+ },
+ "049_49": {
+  "specimen": 13,
+  "field_um": [
+   256.0,
+   256.0
+  ],
+  "pixel_size_um": 0.25,
+  "n_instances": 10,
+  "instances": [
+   {
+    "id": 1,
+    "area_um2": 3.31,
+    "max_depth_um": 1.669,
+    "mean_depth_um": 1.464
+   },
+   {
+    "id": 2,
+    "area_um2": 89.25,
+    "max_depth_um": 4.831,
+    "mean_depth_um": 3.032
+   },
+   {
+    "id": 3,
+    "area_um2": 105.25,
+    "max_depth_um": 3.516,
+    "mean_depth_um": 2.449
+   },
+   {
+    "id": 4,
+    "area_um2": 9.69,
+    "max_depth_um": 2.626,
+    "mean_depth_um": 2.108
+   },
+   {
+    "id": 5,
+    "area_um2": 22.44,
+    "max_depth_um": 2.297,
+    "mean_depth_um": 1.933
+   },
+   {
+    "id": 6,
+    "area_um2": 24.94,
+    "max_depth_um": 3.47,
+    "mean_depth_um": 2.764
+   },
+   {
+    "id": 7,
+    "area_um2": 9.56,
+    "max_depth_um": 2.468,
+    "mean_depth_um": 1.985
+   },
+   {
+    "id": 8,
+    "area_um2": 12.0,
+    "max_depth_um": 3.335,
+    "mean_depth_um": 2.529
+   },
+   {
+    "id": 9,
+    "area_um2": 7.56,
+    "max_depth_um": 2.577,
+    "mean_depth_um": 2.253
+   },
+   {
+    "id": 10,
+    "area_um2": 18.69,
+    "max_depth_um": 2.708,
+    "mean_depth_um": 2.016
+   }
+  ]
+ },
+ "050_50": {
+  "specimen": 13,
+  "field_um": [
+   256.0,
+   256.0
+  ],
+  "pixel_size_um": 0.25,
+  "n_instances": 11,
+  "instances": [
+   {
+    "id": 1,
+    "area_um2": 51.31,
+    "max_depth_um": 2.959,
+    "mean_depth_um": 2.255
+   },
+   {
+    "id": 2,
+    "area_um2": 137.69,
+    "max_depth_um": 7.562,
+    "mean_depth_um": 5.109
+   },
+   {
+    "id": 3,
+    "area_um2": 4.38,
+    "max_depth_um": 2.374,
+    "mean_depth_um": 2.181
+   },
+   {
+    "id": 4,
+    "area_um2": 14.06,
+    "max_depth_um": 3.543,
+    "mean_depth_um": 2.648
+   },
+   {
+    "id": 5,
+    "area_um2": 35.19,
+    "max_depth_um": 3.763,
+    "mean_depth_um": 2.796
+   },
+   {
+    "id": 6,
+    "area_um2": 91.25,
+    "max_depth_um": 5.661,
+    "mean_depth_um": 2.877
+   },
+   {
+    "id": 7,
+    "area_um2": 14.19,
+    "max_depth_um": 1.929,
+    "mean_depth_um": 1.764
+   },
+   {
+    "id": 8,
+    "area_um2": 97.0,
+    "max_depth_um": 4.528,
+    "mean_depth_um": 3.548
+   },
+   {
+    "id": 9,
+    "area_um2": 15.0,
+    "max_depth_um": 2.584,
+    "mean_depth_um": 2.29
+   },
+   {
+    "id": 10,
+    "area_um2": 191.69,
+    "max_depth_um": 8.29,
+    "mean_depth_um": 4.533
+   },
+   {
+    "id": 11,
+    "area_um2": 17.31,
+    "max_depth_um": 3.391,
+    "mean_depth_um": 2.81
+   }
+  ]
+ }
+}
