@@ -25,15 +25,16 @@ pip install -r requirements.txt
 python demo.py --weights weights/yolo11x_seg_fold2.pt
 ```
 
-The trained model (`yolo11x_seg_fold2.pt`, 119 MB) is attached to the GitHub
-Release of this repository because it exceeds the 100 MB file limit. Download
-it and place it in `weights/` before running the demo.
+The trained model (`yolo11x_seg_fold2.pt`, 119 MB) is attached to
+[release v1.0](https://github.com/3182336065/PitRPM/releases/tag/v1.0) because it
+exceeds the 100 MB file limit. Download it and place it in `weights/` before
+running the demo.
 
 Expected output on the bundled fields (YOLO11x-seg, confidence 0.25):
 
 ```
 pooled
-  precision 0.818  recall 0.844  F1 0.831
+  precision 0.818  recall 0.857  F1 0.837
   matched-mask mIoU 0.754
   area RE 0.288  max-depth RE 0.0104  mean-depth RE 0.056
 ```
