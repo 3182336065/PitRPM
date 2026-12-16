@@ -48,13 +48,13 @@ Each `data/<field>.npz` holds
 
 | Array | Type | Meaning |
 |---|---|---|
-| `z` | float32, 1024 × 1024 | height in µm, LEXT export |
+| `z` | float32, 1024 × 1024 | height in **mm** (LEXT export; 1 mm = 1000 µm) |
 | `labels` | uint16, 1024 × 1024 | instance map, 0 = background, k = pit k |
 | `pixel_size_um` | float32 | lateral sampling (0.25 µm for all fields here) |
 | `specimen` | int16 | specimen identifier |
 
-Depth is the residual relative to a morphological local datum (`bg - z`), not an
-absolute depth measured from the original surface to the pit bottom.
+Depth is the residual relative to a morphological local datum (`bg - z`), in mm,
+not an absolute depth measured from the original surface to the pit bottom.
 
 ## Reference annotations
 
