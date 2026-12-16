@@ -68,9 +68,15 @@ missed pits to be added.
 
 `cv_run.py` expects the full 120-field set arranged as `data_final/images/*.png`
 and `labels_final/*.npy`, with fold lists from `make_folds.py`. The complete
-dataset, all fold assignments and the ten trained models are being deposited in
-a permanent archive; the DOI will be added here. This repository is sized so
-that the algorithm can be run and inspected without that download.
+dataset, all fold assignments and the ten trained models are attached to
+[release v1.1-data](https://github.com/3182336065/PitRPM/releases/tag/v1.1-data):
+`PitRPM_full_dataset_v1.zip` (120 height fields with both label versions, fold
+lists and inner-validation lists) and the YOLO11x-seg and YOLO11l-seg
+checkpoints for every fold and seed. The YOLO11x archive is split into three
+byte-exact parts to keep each upload under 400 MB; reassemble them as described
+in `README_JOIN_weights_yolo11x.txt` and check the result against the `.sha256`
+files. This repository is sized so that the algorithm can be run and inspected
+without that download.
 
 ## Requirements
 
